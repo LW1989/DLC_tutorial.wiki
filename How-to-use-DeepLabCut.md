@@ -148,7 +148,13 @@ Mac users please follow these steps:
 
 
 1. connect to the server via the terminal
-2. enter the following command: `jupyter notebook --no-browser --port=8889`
+2. enter the following command: 
+    1. `module load python`
+    2. `module load anaconda`
+    3. `module load cuda`
+    4. `conda activate DEEPLABCUT`
+    5. `export LD_LIBRARY_PATH="$CONDA_PREFIX/lib"` 
+    6. `jupyter-notebook --no-browser --port=8889`
 3. Open a new terminal tab/window and type in the following command: 
 
     `ssh -N -f -L localhost:8888:localhost:8889 university_account_name@hpc.dsc.uni-bremen.de`
