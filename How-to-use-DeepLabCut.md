@@ -5,8 +5,8 @@ Now that you have installed DeepLabCut, you can start using it. Before we can cr
 [https://drive.google.com/file/d/1woqrpY1AQmCbgOlpM7yQYoemQMC_I2xF/view?usp=sharing](https://drive.google.com/file/d/1woqrpY1AQmCbgOlpM7yQYoemQMC_I2xF/view?usp=sharing) 
 
 If you want to cut the video yourself with the script please follow these steps, otherwise proceed to “Creating a DLC-Project”.
-You can find and untrimmed video at:
-https://drive.google.com/file/d/1i7SNM78_PB4eBu5820yy4-n4w2P8rVlr/view?usp=share_link
+You can find and untrimmed video [here](https://drive.google.com/file/d/1i7SNM78_PB4eBu5820yy4-n4w2P8rVlr/view?usp=share_link)
+
 
 
 
